@@ -11,4 +11,4 @@ Amplificador de audio estéreo de alta fidelidad basado en el TDA2005, con entra
 - DISEÑO PCB TDA2005.
 - DISEÑO PCB PREAMPLIFICACIÓN.
   ## Encargados del proyecto
-  Luisa Peñaranda,Stiven Martínez,Luis Mercado, Haslhy Palencia y María Ángel López.
+  Luisa Peñaranda, Stiven Martínez, Luis Mercado, Haslhy Palencia y María Ángel López.
