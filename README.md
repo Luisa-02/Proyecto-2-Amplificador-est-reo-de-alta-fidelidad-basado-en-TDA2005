@@ -6,7 +6,7 @@ Amplificador de audio estéreo de alta fidelidad basado en el TDA2005, con entra
 
 ## VIDEOS PRUEBA PROYECTO
 
-[(<img width="646" height="463" alt="miniatura" src="https://github.com/user-attachments/assets/1c4fff34-794b-453f-b048-be0d1c4dadff" />)](https://drive.google.com/file/d/1z-sKszRioImsAvOnkeCXoJovH1a9zrpZ/view?usp=drive_link/preview)
+[<img width="646" height="463" alt="miniatura" src="https://github.com/user-attachments/assets/1c4fff34-794b-453f-b048-be0d1c4dadff" />](https://drive.google.com/file/d/1z-sKszRioImsAvOnkeCXoJovH1a9zrpZ/view?usp=drive_link/preview)
 
 ## CONTENIDOS:
 - CÓDIGO ESP32: Para el funcionamiento Bluetooth, sistema de luces y pantalla.
